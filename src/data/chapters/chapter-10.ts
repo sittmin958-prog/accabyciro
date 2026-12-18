@@ -1,0 +1,32 @@
+import { Chapter } from "./types";
+
+export const chapter10: Chapter = {
+  slug: "chapter-10",
+  number: 10,
+  title: "Bank Reconciliation",
+  titleMy: "ဘဏ်စာရင်းညှိနှိုင်းခြင်း (စာမျက်နှာ ၇၄–၇၇)",
+  pages: "Pages 74–77",
+  notes: [
+    {
+      title: "Cash Book vs Bank Statement",
+      en: "Unrecorded items (adjust Cash Book): standing orders, direct debits, bank charges, interest, dishonoured cheques, credit transfers. Timing differences (adjust Bank Statement): unpresented cheques, uncleared lodgements/deposits.",
+      my: "• Cash Book ပြင်ရန် (Bank တွင်ရှိပြီး Cash Book တွင်ကျန်): Standing order, Direct debit, Bank charges, Interest, Dishonoured cheque, Credit transfer။\n• Bank Statement ပြင်ရန် (Cash Book တွင်ရှိပြီး Bank တွင်ကျန်): Unpresented cheques, Uncleared deposits။"
+    }
+  ],
+  comics: [
+    {
+      title: "Why don't they match?",
+      uMaung: "Cash book လက်ကျန်နဲ့ Bank statement လက်ကျန် ဘာလို့မတူတာလဲ?",
+      saryayma: "ဘဏ်ခ (Bank charges) တွေ Cash book မှာကျန်နေတာနဲ့၊ ပေးထားတဲ့ချက်လက်မှတ် (Unpresented cheque) ဘဏ်မှာ မထုတ်ရသေးလို့ပါ!",
+      caption: "Adjusted Cash Book = Adjusted Bank Statement"
+    }
+  ],
+  exercises: [
+    {
+      title: "Question (1) — William Jones",
+      question: "Cash book $625. Direct credit $42, Bank interest $54, Standing order $75, Dishonoured cheque $44, Unpresented cheques ($21+$17+$57+$61=$156).",
+      answer: "Adjusted Cash Book = $602 | Bank Statement = $758",
+      explanation: "Cash book: 625 + 42 + 54 - 75 - 44 = $602. Add unpresented cheques $156 → $758."
+    }
+  ]
+};
