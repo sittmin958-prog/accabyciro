@@ -18,6 +18,18 @@ export const chapter13: Chapter = {
       my: "• Debt (Loan notes): ပြန်ဆပ်ရန် တာဝန်ရှိသည် (Liability)၊ အတိုးသည် Finance charge။\n• Equity (Ordinary shares): ပြန်ဆပ်ရန် တာဝန်မရှိပါ။\n• Redeemable preference shares: Liability (Dividend = Finance charge)။\n• Irredeemable preference shares: Equity။"
     }
   ],
+  teacherNotes: [
+    {
+      title: "၁။ Redeemable vs Irredeemable (အလွယ်မှတ်နည်း)",
+      explanationMy: "ပြန်ဆပ်ရမယ့် တာဝန် (Obligation to repay) ရှိရင် Debt/Liability ဖြစ်ပြီး အတိုး/Dividend ကို SPL မှာ Finance Charge (Expense) အဖြစ် ပြရပါတယ်။ ပြန်ဆပ်ရမယ့် တာဝန်မရှိရင် Equity ဖြစ်ပါတယ်။",
+      examples: [
+        "Loan notes → Liability (Interest = Finance charge)",
+        "Ordinary shares → Equity",
+        "Redeemable preference shares → Liability (Dividend = Finance charge)",
+        "Irredeemable preference shares → Equity"
+      ]
+    }
+  ],
   comics: [
     {
       title: "Redeemable vs Irredeemable",

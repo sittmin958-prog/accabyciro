@@ -1,8 +1,15 @@
-export interface NoteSection {
+export interface BilingualNote {
   title: string;
   en: string;
   my: string;
   example?: string;
+}
+
+export interface TeacherExplanation {
+  title: string;
+  explanationMy: string;
+  examples?: string[];
+  examTip?: string;
 }
 
 export interface ComicPanel {
@@ -25,7 +32,12 @@ export interface Chapter {
   title: string;
   titleMy: string;
   pages: string;
-  notes: NoteSection[];
+  /** စာအုပ်ထဲက မူရင်းအင်္ဂလိပ်စာ + မြန်မာဘာသာပြန် (စာရှင်းလင်းချက်) */
+  notes: BilingualNote[];
+  /** ဆရာက ကိုယ်တိုင် ရှင်းပြသလို ရှင်းလင်းချက် + ဥပမာအများကြီး */
+  teacherNotes: TeacherExplanation[];
+  /** ဦးမောင်နှင့် စာရေးမ ကာတွန်းဥပမာများ */
   comics: ComicPanel[];
+  /** လေ့ကျင့်ခန်းနှင့် အဖြေရှင်းလင်းချက်များ */
   exercises: ExerciseItem[];
 }

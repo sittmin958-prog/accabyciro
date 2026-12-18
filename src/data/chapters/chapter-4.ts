@@ -13,14 +13,39 @@ export const chapter4: Chapter = {
       my: "• SFP (SOFP) သည် သတ်မှတ်နေ့တစ်နေ့ရှိ ပိုင်ဆိုင်မှု (Assets)၊ အကြွေး (Liabilities) နှင့် မတည်ငွေ (Capital) တို့၏ အခြေအနေကို ပြသသည်။\n• SPL သည် ကာလတစ်ခုအတွင်း (များသောအားဖြင့် ၁ နှစ်) အမြတ်အရှုံးကို ပြသသည်။\n• SCI သည် SPL နှင့် အခြားပြည့်စုံသော ဝင်ငွေများ ပေါင်းခြင်းဖြစ်သည်။"
     },
     {
-      title: "2.1–2.2 Income (Revenue vs Gains) & Expenditure (Asset vs Expenses)",
-      en: "Revenue = ordinary trading income (sales, rental). Gains = irregular one-off income (profit on disposal of van). Asset expenditure = buying/improving non-current assets used > 12 months. Expenses = day-to-day running costs (rent, wages, repairs).",
-      my: "• Revenue: ပုံမှန်လုပ်ငန်းဝင်ငွေ (အရောင်း၊ ငှားရမ်းခ)။ Gains: တစ်ခါတစ်ရံရသော အမြတ် (ကားဟောင်းရောင်းအမြတ်)။\n• Asset expenditure: ၁၂ လထက်ပိုသုံးမည့် Non-current assets ဝယ်ယူ/အဆင့်မြှင့်တင်စရိတ်။ Expenses: နေ့စဉ်လုပ်ငန်းလည်ပတ်စရိတ်။"
+      title: "2.1 Income (Revenue vs Gains)",
+      en: "Revenue is income from ordinary trading activities (sales, rental). Gains are irregular one-off income (e.g. selling old delivery van above carrying amount).",
+      my: "• Revenue: ပုံမှန်လုပ်ငန်းဝင်ငွေ (အရောင်း၊ ငှားရမ်းခ)။\n• Gains: တစ်ခါတစ်ရံရသော အပိုဝင်ငွေ/အမြတ် (ကားဟောင်းရောင်းအမြတ်)။"
+    },
+    {
+      title: "2.2 Expenditure (Asset Expenditure vs Expenses)",
+      en: "Asset expenditure is buying/improving non-current assets used > 12 months (buildings, vehicles, renovation, overhaul). Expenses are day-to-day running costs (rent, electricity, wages, stationery, repairs & maintenance).",
+      my: "• Asset expenditure: ၁၂ လထက်ပိုသုံးမည့် Non-current assets ဝယ်ယူ/အဆင့်မြှင့်တင်စရိတ်။\n• Expenses: နေ့စဉ်လုပ်ငန်းလည်ပတ်စရိတ်။"
     },
     {
       title: "2.3–2.5 Assets, Capital & Accounting Equation",
-      en: "Current Assets (<1 yr): Inventory, Receivables, Cash/Bank. Non-Current Assets (>1 yr): Buildings, Vehicles, Equipment. Accounting Equation: ASSETS = LIABILITIES + CAPITAL (or CAPITAL = ASSETS - LIABILITIES).",
-      my: "Current Assets (၁ နှစ်အတွင်း ငွေသားပြောင်းလွယ်): Inventory, Receivables, Cash/Bank။ Non-Current Assets (နှစ်ရှည်သုံး): Buildings, Vehicles, Equipment။\nAccounting Equation: ASSETS = LIABILITIES + CAPITAL။"
+      en: "Asset = resource controlled by entity as a result of past events expecting future economic benefits. Current Assets (<1 yr): Inventory, Receivables, Cash/Bank. Non-Current Assets (>1 yr): Buildings, Vehicles, Equipment. Equation: ASSETS = LIABILITIES + CAPITAL.",
+      my: "Current Assets (၁ နှစ်အတွင်း ငွေသားပြောင်းလွယ်): Inventory, Receivables, Cash/Bank။ Non-Current Assets (နှစ်ရှည်သုံး): Buildings, Vehicles, Equipment။\nAccounting Equation: ASSETS = LIABILITIES + CAPITAL (သို့) CAPITAL = ASSETS - LIABILITIES။"
+    }
+  ],
+  teacherNotes: [
+    {
+      title: "၁။ SPL နဲ့ SFP (SOFP) ဘာကွာလဲ?",
+      explanationMy: "SPL က 'ဒီတစ်နှစ်လုံး ငါမြတ်လား ရှုံးလား' (over a period) ဖြေပေးတာ။ SFP/SOFP က 'ဒီနေ့မှာ ပိုင်ဆိုင်မှု/အကြွေး ဘယ်လောက်ရှိလဲ' (at a point in time) ဓာတ်ပုံရိုက်ထားသလို ပြပေးတာပါ။"
+    },
+    {
+      title: "၂။ Revenue vs Gains | Asset Expenditure vs Expenses",
+      explanationMy: "ပုံမှန်အလုပ်က ရတဲ့ငွေ = Revenue (အဝတ်ရောင်းရငွေ)။ တစ်ခါတလေ ကားဟောင်းရောင်းလို့ ပိုမြတ် = Gain။ ၁၂ လကျော်သုံးမယ့် ပစ္စည်းဝယ်/အဆင့်မြှင့် = Asset expenditure။ နေ့စဉ်လည်ပတ်/ပုံမှန်ပြင်ဆင်စရိတ် = Expenses။"
+    },
+    {
+      title: "၃။ Accounting Equation လက်တွေ့ ဥပမာ ၄ ဆင့်",
+      explanationMy: "ASSETS = LIABILITIES + CAPITAL ညီမျှခြင်းဟာ ဘယ်တော့မှ မပျက်ပါဘူး။",
+      examples: [
+        "1. ပိုင်ရှင် ဘဏ်ထဲ $20,000 ထည့်: Assets $20,000 = L $0 + C $20,000",
+        "2. $1,500 နဲ့ Furniture ဝယ်: Bank ($18,500) + Furniture ($1,500) = $20,000 = L $0 + C $20,000",
+        "3. ဝတ်စုံ $700 အကြွေးဝယ်: Assets $20,700 = Payables $700 + Capital $20,000",
+        "4. အရင်း $100 ဝတ်စုံကို $300 ငွေသားရောင်း: Assets $20,900 = Payables $700 + Capital $20,200 (အမြတ် $200 တိုး)"
+      ]
     }
   ],
   comics: [

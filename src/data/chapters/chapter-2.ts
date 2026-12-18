@@ -18,6 +18,36 @@ export const chapter2: Chapter = {
       my: "D.E.A.D (Expenses, Assets, Drawings) တိုးလျှင် Dr၊ လျော့လျှင် Cr။ C.L.I.C (Liabilities, Income, Capital) တိုးလျှင် Cr၊ လျော့လျှင် Dr။"
     }
   ],
+  teacherNotes: [
+    {
+      title: "၁။ Double Entry ရဲ့ အခြေခံ သဘောတရား",
+      explanationMy: "ငွေကြေးကိစ္စတစ်ခု ဖြစ်တိုင်း အနည်းဆုံး အကောင့် ၂ ခုကို သက်ရောက်မှုရှိပါတယ်။ တစ်ဖက်မှာ Debit (Dr — ဘယ်ဘက်) ရေးရင် နောက်တစ်ဖက်မှာ Credit (Cr — ညာဘက်) ကို ပမာဏအတူတူ ရေးရပါတယ်။",
+      examples: [
+        "ငွေသားပေးပြီး ဖုန်းဝယ်ရင်: ဖုန်း (Asset) ရောက်လာသလို၊ ငွေသား (Cash) ထွက်သွားတယ်။ နှစ်ဖက်လုံး တွဲရေးရပါတယ်။"
+      ]
+    },
+    {
+      title: "၂။ DEAD CLIC (အလွယ်မှတ်နည်း)",
+      explanationMy: "D.E.A.D (Drawings, Expenses, Assets) တိုးလာရင် Dr၊ လျော့ရင် Cr။ C.L.I.C (Capital, Liabilities, Income) တိုးလာရင် Cr၊ လျော့ရင် Dr။",
+      examTip: "ကိုယ့်ဆိုင်အတွက် ပစ္စည်းဝင်/ကုန်ကျစရိတ်တိုး = Dr | အကြွေးတင်/ပိုင်ရှင်ငွေထည့်/ရောင်းရငွေဝင် = Cr"
+    },
+    {
+      title: "၃။ Journal Entry လက်တွေ့ ဥပမာ ၆ ခု",
+      explanationMy: "Journal Entry ရေးတဲ့အခါ Dr အကောင့်၊ Cr အကောင့်၊ ငွေပမာဏ နဲ့ Narrative (အကြောင်းအရာတို) ပါရပါတယ်။",
+      examples: [
+        "1. ပိုင်ရှင်က ဘဏ်ထဲ $20,000 ထည့်: Dr Bank $20,000 / Cr Capital $20,000",
+        "2. Furniture $1,500 ဘဏ်ကနေ ချက်ချင်းဝယ်: Dr Furniture $1,500 / Cr Bank $1,500",
+        "3. ဝတ်စုံ $700 အကြွေးဝယ်: Dr Purchases $700 / Cr Payables $700",
+        "4. Manisha ဆီ ငွေသား $300 ရောင်း: Dr Cash $300 / Cr Sales $300",
+        "5. လစာ (Wages) $230 ငွေသားပေး: Dr Wages $230 / Cr Cash $230",
+        "6. ပေးသွင်းသူ Smith ကို ငွေသား $1,000 ပြန်ဆပ်: Dr Smith $1,000 / Cr Cash $1,000"
+      ]
+    },
+    {
+      title: "၄။ T-Account နဲ့ Trial Balance",
+      explanationMy: "T-Account လကုန်ရင် Dr/Cr ခြားနားချက်ကို Balance c/d အဖြစ် ရှာပြီး အကောင့်အားလုံး စုရေးလိုက်ရင် Trial Balance ထွက်ပါတယ်။ Dr ပေါင်းလဒ် = Cr ပေါင်းလဒ် ညီနေရပါမယ်။"
+    }
+  ],
   comics: [
     {
       title: "DEAD CLIC",
